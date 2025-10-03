@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HALLOWEEN PARTY WINDOWS CITY 🎃</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>🎃 Venta de Entradas - Fiesta de Halloween 🎃</h1>
+    <p class="subtitle">¡Prepárate para una noche de terror y diversión!</p>
+  </header>
+
+  <div class="container">
+
+    <!-- ENTRADA VIP -->
+    <div class="card vip">
+      <img src="vip.png" alt="Entrada VIP - imagen" />
+      <div class="card-body">
+        <h3>👑 Entrada VIP</h3>
+        <p>Acceso prioritario - Barra libre - 2 Porciones de Brownie Mágico.</p>
+        <label for="vip-cantidad">Cantidad:</label>
+        <input type="number" id="vip-cantidad" min="1" max="20" value="1">
+        
+        <a 
+          href="https://api.whatsapp.com/send/?phone=593980777291&text=PEDI+ESTA+CANTIDAD+DE+ENTRADAS%3A%0AMI+ENTRADA+ES+VIP" 
+          class="btn" 
+          target="_blank">
+          🛒 COMPRAR - 3.00 USD
+        </a>
+      </div>
+    </div>
+
+    <!-- ENTRADA GENERAL -->
+    <div class="card general">
+      <img src="general.png" alt="Entrada General - imagen" />
+      <div class="card-body">
+        <h3>🧟 Entrada General</h3>
+        <p>Acceso general a la fiesta del inframundo. ¡Ven disfrazado!</p>
+        <label for="general-cantidad">Cantidad:</label>
+        <input type="number" id="general-cantidad" min="1" max="10" value="1">
+        
+        <a 
+          href="https://api.whatsapp.com/send/?phone=593980777291&text=PEDI+ESTA+CANTIDAD+DE+ENTRADAS%3A%0AMI+ENTRADA+ES+GENERAL" 
+          class="btn" 
+          target="_blank">
+          🛒 COMPRAR - 1.50 USD
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>2025 Fiesta Halloween - Windows City 👻</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
